@@ -79,7 +79,7 @@
         // Add the Google Maps script dynamically
         function loadGoogleMapsAPI() {
             const script = document.createElement('script');
-            script.src = `https://maps.googleapis.com/maps/api/js?key=AIzaSyDFbLw6QN-OI-1VkXz5GZ3wGstAgCC4hA4&libraries=places,geometry&callback=initMap`;
+            script.src = `https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places,geometry&callback=initMap`;
             script.async = true;
             script.defer = true;
             document.head.appendChild(script);
